@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B0E14">
+<title>Персональное предложение · Владимир Страйк (100PRO) × Global Plus × Unity Spirit × UM Media Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0E14;--surf:rgba(18,23,33,.78);--gold:#C5A059;--gold2:#E0C07A;--rust:#D94823;--w:#F8FAFC;--dim:#A8B3C4;--bd:rgba(255,255,255,.12);--acc:#C5A059}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--w);font-family:Inter,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.deck{position:fixed;inset:0}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;display:flex;align-items:center;overflow-y:auto}
+.slide.on{opacity:1;visibility:visible}
+.bgimg{position:fixed;inset:0;background-size:cover;background-position:center;transform:scale(1.06);transition:transform 7s ease-out;z-index:0}
+.slide.on .bgimg{transform:scale(1)}
+.bgimg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,14,20,.97) 0%,rgba(11,14,20,.86) 48%,rgba(11,14,20,.45) 100%)}
+@media(max-width:800px){.bgimg::after{background:linear-gradient(180deg,rgba(11,14,20,.72) 0%,rgba(11,14,20,.95) 55%)}}
+.in{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:clamp(70px,10vh,110px) clamp(18px,5vw,56px) 110px}
+.kick{display:inline-block;font-size:clamp(.66rem,1.8vw,.78rem);font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);border:1px solid var(--gold);background:rgba(197,160,89,.1);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,6.4vw,4.2rem);line-height:1.08;max-width:900px;margin-bottom:18px}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.6rem,4.6vw,3rem);line-height:1.12;max-width:860px;margin-bottom:16px}
+h1 em,h2 em{font-style:normal;color:var(--acc)}
+.lead{font-size:clamp(.98rem,2.4vw,1.2rem);color:var(--dim);max-width:720px;line-height:1.6}
+.cards{display:grid;gap:14px;margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));max-width:1050px}
+.c{background:var(--surf);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--bd);border-radius:16px;padding:20px;border-top:3px solid var(--acc)}
+.c .i{font-size:1.6rem;margin-bottom:6px}
+.c h3{font-size:1.05rem;margin-bottom:6px}
+.c p{font-size:.9rem;color:#cbd5e1;line-height:1.55}
+.c.hot{border:2px solid var(--gold);background:linear-gradient(180deg,rgba(197,160,89,.16),var(--surf))}
+.price{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;margin:6px 0 2px}
+.pct{color:var(--gold2);font-weight:700;font-size:.92rem;margin-bottom:8px}
+.badge{display:inline-block;background:var(--gold);color:#000;font-size:.68rem;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.06em;margin-bottom:8px}
+.person{display:flex;gap:18px;align-items:flex-start;background:var(--surf);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:16px;padding:20px;max-width:900px;margin-top:24px;backdrop-filter:blur(10px)}
+.av{flex-shrink:0;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--rust));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:1.5rem;color:#0B0E14}
+.person h3{font-size:1.15rem}.person .r{color:var(--gold2);font-size:.85rem;font-weight:700;margin:2px 0 8px}.person p{color:#cbd5e1;font-size:.92rem;line-height:1.55}
+.letter{background:rgba(248,250,252,.04);border:1px solid var(--bd);border-radius:16px;padding:clamp(18px,3vw,28px);max-width:860px;margin-top:22px;font-size:clamp(.95rem,2.2vw,1.08rem);line-height:1.7;color:#e2e8f0;white-space:pre-line}
+.letter .sig{display:block;margin-top:14px;color:var(--gold2);font-weight:700;font-size:.92rem}
+.tl{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));margin-top:24px;max-width:1080px}
+.tl div{background:var(--surf);border:1px solid var(--bd);border-radius:14px;padding:16px;backdrop-filter:blur(10px)}
+.tl b{color:var(--acc);display:block;font-size:.85rem;margin-bottom:4px}
+.tl p{font-size:.86rem;color:#cbd5e1}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:10px 20px;border-radius:10px;border:1px solid var(--bd);background:rgba(18,23,33,.9);color:var(--w);font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:none}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#957330);color:#0B0E14;border-color:var(--gold2)}
+/* chrome */
+.top{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,40px);background:linear-gradient(180deg,rgba(11,14,20,.92),transparent)}
+.brand{font-size:clamp(.62rem,1.8vw,.75rem);font-weight:800;letter-spacing:.12em;color:var(--gold2);text-transform:uppercase}
+.cnt{font-size:.8rem;color:var(--dim);font-weight:700}
+.prog{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--rust));z-index:11;transition:width .4s}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;justify-content:center;align-items:center;gap:12px;padding:16px 16px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(0deg,rgba(11,14,20,.95),transparent)}
+.nav button{min-width:48px;min-height:48px;border-radius:50%;border:1px solid var(--bd);background:rgba(18,23,33,.9);color:var(--w);font-size:1.2rem;cursor:pointer}
+.dots{display:flex;gap:7px}
+.dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:.3s}
+.dot.on{background:var(--gold);width:26px;border-radius:999px}
+@media print{html,body{overflow:visible;height:auto}.deck{position:static}.slide{position:relative;opacity:1;visibility:visible;min-height:100vh;page-break-after:always}.bgimg{position:absolute}.top,.nav,.prog,.btns{display:none}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="top"><span class="brand" id="brand">Strike · 100PRO × Global Plus × Unity Spirit × UM</span><span class="cnt" id="cnt"></span></div>
+<div class="deck" id="deck"></div>
+<div class="nav"><button onclick="go(cur-1)" aria-label="Назад">←</button><div class="dots" id="dots"></div><button onclick="go(cur+1)" aria-label="Вперёд">→</button></div>
+
+<script>
+const PLANS={
+ A:{n:'Фикс-Старт',p:'450 000 ₽',s:'+ 5 % дохода · 24 мес.',d:'Предсказуемый бюджет, почти весь доход остаётся у лейбла. Пилот 90 дней, до 3 треков.'},
+ B:{n:'Результат',p:'150 000 ₽',s:'+ 15 % дохода · 36 мес.',d:'Минимальный взнос, бонус 75 000 ₽ только за трек в топ-100. Платите за результат.'},
+ C:{n:'Альянс 0 ₽',p:'0 ₽',s:'35 % дохода · 36 мес.',d:'Весь продакшн финансируем мы. Ноль финансового риска для лейбла, доход делим.'}
+};
+const S={
+ _:{name:'вашего лейбла',img:'hero_moscow_night',acc:'#C5A059',plan:'B',
+   hook:'Вторая жизнь хитам. <em>Новый уровень артистам.</em>',
+   why:'Рынок растёт, но вместе с ним растут расходы на артистов и контент. Мы берём на себя объём, до которого не доходят руки, и делим результат.',
+   o:[['🎛️','Апгрейд каталога','Ремастер, ремиксы, sped up / slowed, акустика, англоязычные версии.'],['📱','Контент-фабрика','30+ вертикальных видео на трек, Canvas, визуализаторы, тексты и субтитры.'],['🌎','Северная Америка','Съёмки и синхронизация в кино, ТВ и рекламе через UM Media Group (Торонто).']]},
+ lotus:{name:'Lotus Music',img:'toronto_film_set',acc:'#E0C07A',plan:'A',
+   hook:'Lotus растёт быстрее рынка. <em>Дадим этому росту продакшн-мощность.</em>',
+   why:'Когда лейбл растёт так быстро, узким местом становятся контент и продакшн. Мы закрываем это за 2–3 недели и выводим ваших артистов на Северную Америку.',
+   o:[['🎬','Клипы и лайвы в Торонто','Продакшн UM Media Group: площадка, техника, команда.'],['📱','30+ видео на трек','Вертикальный контент на каждый релиз, без нагрузки на вашу команду.'],['🌎','Синхронизация','Предложение треков в кино- и рекламные проекты Канады.']]},
+ gamma:{name:'Gamma Music',img:'vertical_content',acc:'#F59E0B',plan:'B',
+   hook:'Полный цикл Gamma Music <em>с двигателем, который окупается сам.</em>',
+   why:'Независимому лейблу важна эффективность каждого рубля. Мы предлагаем модель, где мы зарабатываем только вместе с вами.',
+   o:[['⚙️','ИИ-пакет на релиз','Апгрейд, версии, Canvas, вертикальные видео за 14–21 день.'],['🎛️','Оживление каталога','Новые версии треков, которые уже доказали свою силу.'],['📊','Прозрачность','Еженедельный отчёт и онлайн-кабинет проекта.']]},
+ gazgolder:{name:'Gazgolder',img:'old_school_cipher',acc:'#D94823',plan:'B',
+   hook:'Дебют стоит дорого. <em>Сделаем его менее рискованным.</em>',
+   why:'В каждого нового артиста вкладываются серьёзные бюджеты. Мы помогаем снизить риск: тестируем материал и даём контент в больших объёмах ещё до основных вложений.',
+   o:[['🧪','Тест треков до релиза','Проверка реакции аудитории на сниппетах и коротких видео.'],['📱','Контент для дебюта','30+ вертикальных роликов на трек, визуализаторы, Canvas.'],['🎬','Клипы UM Media Group','Продакшн в Торонто для артистов с международным потенциалом.']]},
+ melon:{name:'Melon Music',img:'vertical_content',acc:'#22C55E',plan:'B',
+   hook:'Новая школа звучит громко. <em>Пусть она так же и выглядит.</em>',
+   why:'Для новой школы визуал и короткие видео — это главный канал. Мы даём фабрику контента и продакшн-уровень кино.',
+   o:[['📱','Фабрика вертикалок','30+ роликов на трек за 2–3 недели.'],['🎬','Кино-продакшн','Клипы и визуал от UM Media Group (Торонто).'],['🔁','Sped up / slowed','Альтернативные версии для трендов коротких видео.']]},
+ pmi:{name:'Первое музыкальное издательство',img:'catalog_vinyl_gold',acc:'#E0C07A',plan:'C',
+   hook:'Ваш каталог — это золото. <em>Сделаем так, чтобы оно звучало сегодня.</em>',
+   why:'Хиты, которые знает вся страна, могут зарабатывать заново: в новых версиях, коротких видео и зарубежной синхронизации. Без вложений с вашей стороны.',
+   o:[['💿','Вторая жизнь хитам','Ремиксы, sped up / slowed, акустика, новые аранжировки.'],['🌎','Синхронизация за рубежом','Кино, сериалы, реклама через UM Media Group.'],['📱','Контент к каталогу','Вертикальные видео и визуализаторы к классике.']]},
+ koala:{name:'Koala Music',img:'studio_console',acc:'#60A5FA',plan:'C',
+   hook:'Рост без роста расходов. <em>Модель 0 ₽ для Koala Music.</em>',
+   why:'Борьба за артистов делает каждый проект дороже. Мы финансируем продакшн и контент сами, а зарабатываем только долю от прироста.',
+   o:[['💸','0 ₽ вложений','Продакшн и контент на нашей стороне.'],['🎛️','Апгрейд каталога','Новые версии и вторая жизнь сильных треков.'],['🌎','Северная Америка','Синхронизация и съёмки через UM Media Group.']]},
+ sp:{name:'S&P Digital',img:'hero_moscow_night',acc:'#A78BFA',plan:'A',
+   hook:'Лидерам рынка — <em>контент дешевле и быстрее.</em>',
+   why:'При вашем масштабе даже небольшое снижение стоимости контента на релиз даёт серьёзный эффект. Предлагаем начать с небольшого пилота.',
+   o:[['⚙️','ИИ-конвейер','Апгрейд, версии, 30+ видео, Canvas, EN-субтитры на трек.'],['🌎','Северная Америка','Продакшн и синхронизация через UM Media Group.'],['🧪','Пилот 90 дней','До 3 треков, понятный бюджет, решение по итогам.']]},
+ soyuz:{name:'Soyuz Music',img:'catalog_vinyl_gold',acc:'#F97316',plan:'C',
+   hook:'От поп до рока: <em>каталог, который может звучать по-новому.</em>',
+   why:'Разножанровый каталог отлично подходит для апгрейда и зарубежной синхронизации. Модель без вложений.',
+   o:[['🎸','Новые версии','Акустика, ремиксы, англоязычные адаптации.'],['🌎','Синхронизация','Кино и реклама в Канаде через UM Media Group.'],['📱','Контент к каталогу','Вертикальные видео и визуализаторы.']]},
+ blackstar:{name:'Black Star',img:'toronto_film_set',acc:'#F8FAFC',plan:'C',
+   hook:'Новая глава Black Star — <em>новые лица и проекты.</em>',
+   why:'Предлагаем совместный проект: новый артист или новое направление. Финансирование продакшна на нашей стороне, доход делим.',
+   o:[['⭐','Совместный проект','Новый артист или саб-направление под вашим брендом.'],['🎬','Продакшн UM','Клипы и контент уровня кино.'],['💸','0 ₽ вложений','Финансирование на нашей стороне.']]},
+ velvet:{name:'Velvet Music',img:'studio_console',acc:'#EC4899',plan:'B',
+   hook:'Поп-хиты Velvet <em>в новой упаковке.</em>',
+   why:'Поп-каталог живёт дольше, когда у хитов появляются новые версии и контент. Платите преимущественно за результат.',
+   o:[['🎛️','Ремиксы и версии','Новые аранжировки поп-хитов.'],['📱','Контент','Вертикальные видео, визуализаторы, Canvas.'],['🌎','Зарубежье','Синхронизация через UM Media Group.']]},
+ rhymes:{name:'Rhymes Music',img:'vertical_content',acc:'#FACC15',plan:'B',
+   hook:'Тренды рождаются в коротких видео. <em>Давайте их производить.</em>',
+   why:'Ваша аудитория живёт в коротких видео. Даём фабрику контента и версии треков под тренды.',
+   o:[['📱','30+ видео на трек','Вертикальный контент за 2–3 недели.'],['🔁','Версии под тренды','Sped up / slowed, визуализаторы, сниппеты.'],['🌎','Синхронизация','Зарубежные проекты UM Media Group.']]},
+ mts:{name:'МТС Лейбл',img:'hero_moscow_night',acc:'#EF4444',plan:'A',
+   hook:'Контент для артистов экосистемы — <em>в нужном объёме и в срок.</em>',
+   why:'Экосистеме нужен постоянный поток контента для артистов и платформ. Предлагаем конвейер с фиксированной стоимостью пилота.',
+   o:[['⚙️','ИИ-конвейер','Апгрейд, версии, видео, визуализаторы, тексты.'],['🎬','Продакшн UM','Съёмки и синхронизация в Северной Америке.'],['📊','Фиксированный пилот','Понятный бюджет и отчётность.']]},
+ vk:{name:'VK Records',img:'vertical_content',acc:'#3B82F6',plan:'A',
+   hook:'Артисты VK Records — <em>с контентом под каждую витрину.</em>',
+   why:'Клипы, вертикальные видео и визуализаторы — топливо для экосистемы VK. Предлагаем конвейер с фиксированной стоимостью пилота.',
+   o:[['📱','Контент для VK Клипов','30+ вертикальных видео на трек.'],['🎛️','Апгрейд треков','Ремастер, версии, синхронизированные тексты.'],['🎬','Продакшн UM','Съёмки и синхронизация за рубежом.']]}
+};
+const key=(new URLSearchParams(location.search).get('s')||'_').toLowerCase();
+const L=S[key]||S._;const isG=!S[key]||key==='_';
+document.documentElement.style.setProperty('--acc',L.acc);
+document.title=(isG?'Партнёрство для лейблов':'Предложение для '+L.name)+' · Strike × 100PRO × Global Plus';
+const greet=isG?'Уважаемые коллеги!':`Уважаемая команда ${L.name}!`;
+const P=PLANS[L.plan];
+const others=Object.keys(PLANS).filter(k=>k!==L.plan);
+const planCard=(k,hot)=>`<div class="c${hot?' hot':''}">${hot?'<span class="badge">РЕКОМЕНДУЕМ ДЛЯ '+(isG?'ВАС':L.name.toUpperCase())+'</span>':''}<h3>Вариант ${k} · ${PLANS[k].n}</h3><div class="price">${PLANS[k].p}</div><div class="pct">${PLANS[k].s}</div><p>${PLANS[k].d}</p></div>`;
+const slides=[
+ {img:L.img,h:`<span class="kick">${isG?'Персональное предложение':'Персональное предложение для '+L.name}</span><h1>${L.hook}</h1><p class="lead">Владимир Страйк (100PRO) · Global Plus · Unity Spirit Partners Inc. · UM Media Group (Торонто)</p><div class="btns"><button class="btn btn-gold" onclick="go(1)">Начать →</button></div>`},
+ {img:'old_school_cipher',h:`<span class="kick">Кто представляет предложение</span><h2>Наследие 100PRO. <em>Технологии и продакшн нового поколения.</em></h2>
+  <div class="person"><div class="av">ВС</div><div><h3>Владимир Страйк</h3><div class="r">Резидент 100PRO · Global Plus (Россия)</div><p>Соул- и R&B-вокалист, открытый Владом Валовым (ШЕFF), бессменным лидером Bad Balance. Альбом «Ритм дождя» вышел на 100PRO. Участник проектов Bad Balance и 100PRO Family. Знает индустрию изнутри — как артист, а не как посредник.</p></div></div>
+  <div class="cards"><div class="c"><div class="i">🧠</div><h3>Unity Spirit Partners Inc.</h3><p>Продюсирование, стратегия, ИИ-конвейер и онлайн-кабинет отчётности.</p></div><div class="c"><div class="i">🎬</div><h3>UM Media Group</h3><p>Продакшн-группа из Торонто: кино, ТВ, реклама, клипы, трансляции концертов.</p></div><div class="c"><div class="i">🇷🇺</div><h3>Global Plus</h3><p>Российская сторона договора. Расчёты в рублях, закрывающие документы.</p></div></div>`},
+ {img:L.img==='studio_console'?'hero_moscow_night':'studio_console',h:`<span class="kick">Почему сейчас</span><h2>${isG?'Что мы видим на рынке':'Что мы видим для '+L.name}</h2><p class="lead">${L.why}</p>
+  <div class="cards">${L.o.map(x=>`<div class="c"><div class="i">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('')}</div>`},
+ {img:'toronto_film_set',h:`<span class="kick">Что входит в пилот</span><h2>Один трек — <em>целая экосистема контента</em></h2>
+  <div class="cards"><div class="c"><div class="i">🎛️</div><h3>Апгрейд</h3><p>Ремастер, ремикс, sped up / slowed, акустика, англоязычный куплет.</p></div><div class="c"><div class="i">📱</div><h3>30+ видео</h3><p>Shorts, VK Клипы, Reels для зарубежья, Canvas, визуализатор.</p></div><div class="c"><div class="i">🌍</div><h3>Тексты и EN</h3><p>Синхронизированные тексты и англоязычные субтитры.</p></div><div class="c"><div class="i">🎬</div><h3>Синхронизация</h3><p>Предложение треков в кино и рекламу UM Media Group.</p></div></div>
+  <p class="lead" style="margin-top:20px">🔒 Гарантируем объём работ и сроки по договору. Прослушивания не продаём: наш доход зависит от вашего.</p>`},
+ {img:'catalog_vinyl_gold',h:`<span class="kick">Формат партнёрства</span><h2>Три варианта. <em>Рекомендуем ${L.plan} · ${P.n}</em></h2>
+  <div class="cards">${planCard(L.plan,true)}${others.map(k=>planCard(k,false)).join('')}</div>`},
+ {img:'vertical_content',h:`<span class="kick">План на 90 дней</span><h2>Первый результат — <em>через 3 недели</em></h2>
+  <div class="tl"><div><b>День 0</b><p>Встреча, выбор формата, договор с Global Plus.</p></div><div><b>Дни 1–7</b><p>Аудит треков и аудитории, план в онлайн-кабинете.</p></div><div><b>Дни 14–21</b><p>Первый пакет: апгрейд, 30+ видео, Canvas, тексты.</p></div><div><b>Дни 22–90</b><p>Остальные треки, съёмки, еженедельные отчёты.</p></div><div><b>День 90</b><p>Итоги и решение о продлении.</p></div></div>`},
+ {img:L.img,h:`<span class="kick">Обращение</span><h2>Слово от <em>Владимира Страйка</em></h2>
+  <div class="letter">${greet}
+
+Меня зовут Владимир Страйк, я резидент 100PRO. Много лет я работаю рядом с Владом Валовым и командой Bad Balance и знаю, сколько труда стоит за каждым хитом и каждым новым именем.
+
+Сегодня я пришёл к вам вместе с партнёрами: Unity Spirit Partners Inc. и продакшн-группой UM Media Group из Торонто. Мы хотим предложить ${isG?'вашему лейблу':L.name} то, чего не хватает многим: продакшн, контент и выход на Северную Америку без лишней нагрузки на вашу команду.
+
+Мы не продаём рекламу и не обещаем цифры, которых нельзя гарантировать. Мы предлагаем работать вместе и делить результат. Для вас мы рекомендуем формат «${P.n}». Первый результат вы увидите через три недели.
+
+Буду рад встрече и разговору.<span class="sig">Владимир Страйк · резидент 100PRO · Global Plus × Unity Spirit Partners Inc. × UM Media Group</span></div>
+  <div class="btns"><a class="btn btn-gold" href="./#plans">Подробные условия</a><button class="btn" onclick="window.print()">📄 Сохранить PDF</button></div>`}
+];
+const deck=document.getElementById('deck'),dots=document.getElementById('dots');
+slides.forEach((s,i)=>{const d=document.createElement('section');d.className='slide';d.innerHTML=`<div class="bgimg" style="background-image:url(img/${s.img}.jpg)"></div><div class="in">${s.h}</div>`;deck.appendChild(d);
+ const b=document.createElement('span');b.className='dot';b.onclick=()=>go(i);dots.appendChild(b);});
+let cur=0;
+function go(i){i=Math.max(0,Math.min(slides.length-1,i));cur=i;
+ document.querySelectorAll('.slide').forEach((s,k)=>{s.classList.toggle('on',k===i);if(k===i)s.scrollTop=0});
+ document.querySelectorAll('.dot').forEach((d,k)=>d.classList.toggle('on',k===i));
+ document.getElementById('cnt').textContent=`${i+1} / ${slides.length}`;
+ document.getElementById('prog').style.width=((i+1)/slides.length*100)+'%';
+ history.replaceState(null,'',location.pathname+location.search+'#'+(i+1));}
+go(Math.max(0,(parseInt(location.hash.slice(1))||1)-1));
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}});
+let x0=null,y0=null;addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1));x0=null},{passive:true});
+</script>
+</body>
+</html>
