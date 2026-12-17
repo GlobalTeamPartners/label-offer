@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B0E14">
+<title>Global Plus × Unity Spirit Partners × UM Media Group — Партнёрство для лейблов</title>
+<meta name="description" content="Продакшн, апгрейд каталога, ИИ-контент и международная синхронизация для музыкальных лейблов. Три формата партнёрства: Фикс-Старт, Результат, Альянс 0 ₽.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0E14;--surf:#121721;--card:#18202E;--gold:#C5A059;--gold2:#E0C07A;--rust:#D94823;--green:#10B981;--blue:#3B82F6;--w:#F8FAFC;--dim:#94A3B8;--bd:rgba(255,255,255,.09);--bdg:rgba(197,160,89,.35);--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--w);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;max-width:100vw;-webkit-tap-highlight-color:transparent}
+a{color:var(--gold2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header{background:radial-gradient(ellipse at top,#1d2638 0%,var(--bg) 70%);border-bottom:2px solid var(--bdg);padding:clamp(28px,6vw,64px) 0 clamp(24px,5vw,48px);text-align:center}
+.pill{display:inline-block;font-size:clamp(.66rem,2vw,.76rem);font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px;border:1px solid var(--gold);background:rgba(197,160,89,.1);color:var(--gold2);margin-bottom:16px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.7rem,5.5vw,3rem);line-height:1.15;margin-bottom:14px}
+h1 em{font-style:normal;color:var(--gold2)}
+.lead{max-width:780px;margin:0 auto 22px;color:var(--dim);font-size:clamp(.92rem,2.6vw,1.08rem)}
+.cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 20px;border-radius:10px;border:1px solid var(--bd);background:var(--surf);color:var(--w);font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{border-color:var(--gold);color:var(--gold2)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#957330);color:#0B0E14;border-color:var(--gold2)}
+.btn-gold:hover{color:#000;box-shadow:0 0 18px rgba(197,160,89,.35)}
+nav{position:sticky;top:0;z-index:50;background:rgba(14,18,26,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex-shrink:0;padding:14px 12px;color:var(--dim);text-decoration:none;font-weight:600;font-size:.86rem;white-space:nowrap;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{color:var(--gold2);border-bottom-color:var(--gold)}
+section{padding:clamp(36px,7vw,72px) 0;border-bottom:1px solid var(--bd)}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.4rem,4.2vw,2.1rem);margin-bottom:10px}
+.sub{color:var(--dim);max-width:820px;margin-bottom:28px;font-size:clamp(.9rem,2.4vw,1rem)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:22px;position:relative;overflow:hidden;transition:.25s}
+.card:hover{border-color:var(--bdg);transform:translateY(-2px)}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--acc,var(--gold))}
+.ico{font-size:1.8rem;margin-bottom:8px}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p,.card li{color:#cbd5e1;font-size:.9rem}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:10px}
+.card li::before{content:'✓ ';color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:28px}
+.stat{background:var(--surf);border:1px solid var(--bd);border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:clamp(1.5rem,4vw,2rem);color:var(--gold)}
+.stat span{font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);font-weight:600}
+/* PLANS */
+.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:stretch}
+.plan{background:var(--surf);border:1px solid var(--bd);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column;position:relative}
+.plan.hot{border:2px solid var(--gold);background:linear-gradient(180deg,rgba(197,160,89,.08),var(--surf) 40%)}
+.tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:#000;font-size:.7rem;font-weight:800;padding:4px 12px;border-radius:999px;letter-spacing:.06em;white-space:nowrap}
+.plan .lbl{font-size:.75rem;font-weight:800;letter-spacing:.1em;color:var(--gold2);text-transform:uppercase}
+.plan h3{font-family:'Playfair Display',serif;font-size:1.5rem;margin:4px 0 12px}
+.price{font-size:clamp(1.8rem,5vw,2.3rem);font-weight:800;line-height:1.1}
+.price small{font-size:.9rem;color:var(--dim);font-weight:600}
+.pct{margin:8px 0 14px;font-size:1rem;color:var(--gold2);font-weight:700}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:20px;flex:1}
+.plan li{font-size:.88rem;color:#cbd5e1;padding-left:20px;position:relative}
+.plan li::before{content:'✓';position:absolute;left:0;color:var(--gold)}
+.plan .for{font-size:.8rem;color:var(--dim);margin-bottom:14px;border-top:1px solid var(--bd);padding-top:12px}
+/* TABLE */
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r);background:var(--surf);-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.88rem}
+th,td{padding:13px 14px;text-align:left;border-bottom:1px solid rgba(255,255,255,.05)}
+th{background:#141A24;color:var(--gold2)}
+td:first-child{color:var(--dim);font-weight:600}
+/* CALC */
+.calc{background:var(--surf);border:1px solid var(--bdg);border-radius:18px;padding:clamp(18px,4vw,30px)}
+.calc label{display:block;font-size:.8rem;font-weight:700;color:var(--dim);text-transform:uppercase;margin-bottom:6px}
+.calc input[type=range]{width:100%;accent-color:var(--gold);height:32px}
+.calc .val{font-size:1.6rem;font-weight:800;color:var(--gold2);margin-bottom:18px}
+.res{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.res div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px}
+.res h4{font-size:.85rem;color:var(--gold2);margin-bottom:8px}
+.res p{font-size:.85rem;color:#cbd5e1;display:flex;justify-content:space-between;gap:8px}
+.res p b{color:var(--w)}
+.note{font-size:.8rem;color:var(--dim);margin-top:14px}
+/* TIMELINE */
+.tl{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:16px;background:var(--surf);border:1px solid var(--bd);border-radius:var(--r);padding:18px}
+.step .d{flex-shrink:0;width:74px;font-weight:800;color:var(--gold);font-size:.9rem}
+.step h4{margin-bottom:4px}
+.step p{color:#cbd5e1;font-size:.9rem}
+/* FAQ */
+details{background:var(--surf);border:1px solid var(--bd);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::after{content:' +';color:var(--gold)}
+details[open] summary::after{content:' −'}
+details p{color:#cbd5e1;margin-top:10px;font-size:.92rem}
+.alert{border-left:3px solid var(--gold);background:rgba(197,160,89,.08);padding:14px 16px;border-radius:6px;font-size:.9rem;color:#e2e8f0;margin-top:20px}
+/* MODAL */
+.mb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:100;align-items:center;justify-content:center;padding:16px}
+.mb.on{display:flex}
+.mbox{background:var(--surf);border:1px solid var(--bdg);border-radius:16px;max-width:520px;width:100%;padding:24px;max-height:90vh;overflow-y:auto}
+.mbox h3{font-family:'Playfair Display',serif;color:var(--gold2);margin-bottom:12px}
+.mbox input,.mbox select,.mbox textarea{width:100%;background:var(--bg);border:1px solid var(--bd);color:var(--w);border-radius:10px;padding:11px 12px;font:inherit;margin-bottom:10px;min-height:44px}
+.mbox textarea{min-height:120px}
+footer{text-align:center;padding:36px 16px 48px;color:var(--dim);font-size:.84rem}
+@media(max-width:600px){.step{flex-direction:column;gap:4px}.step .d{width:auto}}
+@media print{nav,.cta-row,.btn,.mb{display:none!important}body{background:#fff;color:#000}.card,.plan,.calc,.step,details{background:#fff;color:#000;border-color:#ccc}.card p,.card li,.plan li,.step p,details p{color:#222}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="pill">Global Plus × Unity Spirit Partners Inc. × UM Media Group</div>
+    <h1>Вторая жизнь вашим хитам.<br><em>Новый уровень вашим артистам.</em></h1>
+    <p class="lead">Мы берём на себя продакшн, апгрейд каталога, ИИ-контент и международную синхронизацию по вашим трекам, а доход делим с вами. Три формата: от фиксированного пилота до партнёрства без вашего бюджета.</p>
+    <div class="cta-row">
+      <a href="#plans" class="btn btn-gold">Смотреть 3 варианта</a>
+      <button class="btn" onclick="openM()">✍️ Выбрать формат</button>
+      <button class="btn" onclick="window.print()">📄 Сохранить PDF</button>
+    </div>
+    <div class="stats wrap" style="padding:0">
+      <div class="stat"><b>14–21</b><span>день до первого пакета</span></div>
+      <div class="stat"><b>30+</b><span>вертикальных видео на трек</span></div>
+      <div class="stat"><b>2</b><span>рынка: РФ/СНГ + Сев. Америка</span></div>
+      <div class="stat"><b>0 ₽</b><span>старт в формате «Альянс»</span></div>
+    </div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#who">Кто мы</a><a href="#what">Что делаем</a><a href="#plans">3 варианта</a><a href="#compare">Сравнение</a><a href="#calc">Калькулятор</a><a href="#how">Как работаем</a><a href="#faq">Вопросы</a>
+</div></nav>
+
+<section id="who"><div class="wrap">
+  <h2>Кто мы</h2>
+  <p class="sub">Международный альянс: российское юрлицо для договора и расчётов, продюсерская и технологическая команда и продакшн-студия в Канаде.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🇷🇺</div><h3>Global Plus</h3><p>Российская сторона договора. Представитель — <b>Владимир</b>. Договор с российским юрлицом, расчёты в рублях, закрывающие документы.</p></div>
+    <div class="card" style="--acc:var(--blue)"><div class="ico">🧠</div><h3>Unity Spirit Partners Inc.</h3><p>Продюсирование, стратегия и ИИ-конвейер: апгрейд треков, контент-фабрика, аналитика и онлайн-кабинет отчётности.</p></div>
+    <div class="card" style="--acc:var(--rust)"><div class="ico">🎬</div><h3>UM Media Group (Торонто)</h3><p>Продакшн-группа: кино, ТВ-шоу, реклама, клипы, подкасты, трансляции концертов, своя площадка и техника. <a href="https://ummediagroup.com" target="_blank" rel="noopener">ummediagroup.com</a></p></div>
+  </div>
+</div></section>
+
+<section id="what"><div class="wrap">
+  <h2>Что получает лейбл</h2>
+  <p class="sub">Мы не заменяем вашу команду. Мы берём объём, до которого у неё не доходят руки.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🎛️</div><h3>Апгрейд каталога</h3><ul><li>Ремастер под стандарты стримингов</li><li>Ремиксы, sped up / slowed, акустика</li><li>Англоязычные куплеты и адаптации</li></ul></div>
+    <div class="card" style="--acc:var(--rust)"><div class="ico">📱</div><h3>Контент-фабрика</h3><ul><li>30+ вертикальных видео на трек</li><li>Canvas, визуализаторы, сниппеты</li><li>Синхронизированные тексты, EN-субтитры</li></ul></div>
+    <div class="card" style="--acc:var(--blue)"><div class="ico">🌎</div><h3>Северная Америка</h3><ul><li>Съёмки клипов и лайвов в Торонто</li><li>Синхронизация в кино, ТВ и рекламу</li><li>Трансляции концертов</li></ul></div>
+    <div class="card" style="--acc:var(--green)"><div class="ico">📊</div><h3>Прозрачность</h3><ul><li>Онлайн-кабинет проекта</li><li>Еженедельный отчёт</li><li>Объём и сроки работ в договоре</li></ul></div>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2>Три формата партнёрства</h2>
+  <p class="sub">Чем меньше ваш стартовый вклад, тем больше наша доля в результате. Пилот длится 90 дней, первый пакет вы получаете через 14–21 день.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="lbl">Вариант A</div><h3>Фикс-Старт</h3>
+      <div class="price">450 000 ₽ <small>/ пилот</small></div>
+      <div class="pct">+ всего 5 % от чистого дохода · 24 мес.</div>
+      <ul>
+        <li>50 % при подписании, 50 % на 21-й день</li>
+        <li>До 3 треков, 1 артист, 90 дней</li>
+        <li>Полный пакет: апгрейд, 30+ видео на трек, Canvas</li>
+        <li>Предложение в синхронизацию UM</li>
+        <li>Почти весь доход остаётся у лейбла</li>
+      </ul>
+      <div class="for">Для лейблов, которые хотят предсказуемый бюджет и максимум дохода себе.</div>
+      <button class="btn" onclick="openM('A — Фикс-Старт')">Выбрать A</button>
+    </div>
+    <div class="plan hot">
+      <div class="tag">ОПТИМАЛЬНЫЙ БАЛАНС</div>
+      <div class="lbl">Вариант B</div><h3>Результат</h3>
+      <div class="price">150 000 ₽ <small>/ старт</small></div>
+      <div class="pct">+ 15 % от чистого дохода · 36 мес.</div>
+      <ul>
+        <li>Минимальный взнос при подписании</li>
+        <li>До 3 треков за 90 дней + продление</li>
+        <li>Бонус 75 000 ₽ только за трек в топ-100 VK Музыки или Яндекс Музыки</li>
+        <li>Полный пакет контента и синхронизации</li>
+        <li>Наш доход растёт только вместе с вашим</li>
+      </ul>
+      <div class="for">Для лейблов, которым важно платить за результат, а не за процесс.</div>
+      <button class="btn btn-gold" onclick="openM('B — Результат')">Выбрать B</button>
+    </div>
+    <div class="plan">
+      <div class="lbl">Вариант C</div><h3>Альянс 0 ₽</h3>
+      <div class="price">0 ₽ <small>вложений</small></div>
+      <div class="pct">35 % от чистого дохода · 36 мес. + пролонгация</div>
+      <ul>
+        <li>Весь продакшн финансируем мы</li>
+        <li>Каталог от 10 треков или 1–2 новых проекта</li>
+        <li>Долгосрочная работа: каталог, новые релизы, синхронизация</li>
+        <li>Доля только с дохода по совместным проектам</li>
+        <li>Ноль финансового риска для лейбла</li>
+      </ul>
+      <div class="for">Для лейблов с сильным каталогом и для запуска новых проектов без бюджета.</div>
+      <button class="btn" onclick="openM('C — Альянс 0 ₽')">Выбрать C</button>
+    </div>
+  </div>
+  <div class="alert">🔒 Мы гарантируем <b>объём работ и сроки</b>, они прописаны в договоре. Мы <b>не продаём</b> прослушивания и места в плейлистах: такие обещания означают накрутку и риск блокировки карточки артиста. Поэтому наш доход привязан к вашему.</div>
+</div></section>
+
+<section id="compare"><div class="wrap">
+  <h2>Сравнение</h2>
+  <div class="tw"><table>
+    <tr><th></th><th>A · Фикс-Старт</th><th>B · Результат</th><th>C · Альянс 0 ₽</th></tr>
+    <tr><td>Взнос лейбла</td><td>450 000 ₽</td><td>150 000 ₽</td><td>0 ₽</td></tr>
+    <tr><td>Наша доля</td><td>5 %</td><td>15 % + бонус за топ-100</td><td>35 %</td></tr>
+    <tr><td>Срок доли</td><td>24 мес.</td><td>36 мес.</td><td>36 мес. + пролонгация</td></tr>
+    <tr><td>Объём</td><td>до 3 треков</td><td>до 3 треков + продление</td><td>от 10 треков / 1–2 проекта</td></tr>
+    <tr><td>Риск лейбла</td><td>Фиксированный</td><td>Минимальный</td><td>Нулевой</td></tr>
+    <tr><td>Первый пакет</td><td colspan="3">14–21 день · отчёт каждую неделю · кабинет онлайн</td></tr>
+  </table></div>
+  <p class="note">Права на фонограммы и произведения остаются у правообладателя. Доля считается от чистого дохода по трекам и проектам, входящим в договор.</p>
+</div></section>
+
+<section id="calc"><div class="wrap">
+  <h2>Калькулятор</h2>
+  <p class="sub">Сдвиньте ползунок: сколько дополнительного дохода за 24 месяца могут принести треки из договора. Это иллюстрация, а не прогноз.</p>
+  <div class="calc">
+    <label for="rev">Дополнительный чистый доход за 24 мес.</label>
+    <div class="val" id="revV">3 000 000 ₽</div>
+    <input type="range" id="rev" min="0" max="30000000" step="250000" value="3000000" oninput="calc()">
+    <div class="res">
+      <div><h4>A · Фикс-Старт</h4><p>Вложено <b id="a1"></b></p><p>Наша доля <b id="a2"></b></p><p>Остаётся лейблу <b id="a3"></b></p></div>
+      <div><h4>B · Результат</h4><p>Вложено <b id="b1"></b></p><p>Наша доля <b id="b2"></b></p><p>Остаётся лейблу <b id="b3"></b></p></div>
+      <div><h4>C · Альянс 0 ₽</h4><p>Вложено <b id="c1"></b></p><p>Наша доля <b id="c2"></b></p><p>Остаётся лейблу <b id="c3"></b></p></div>
+    </div>
+    <p class="note">«Остаётся лейблу» = доход − наша доля − взнос. Бонусы варианта B за топ-100 не учтены.</p>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>Как работаем</h2>
+  <div class="tl">
+    <div class="step"><div class="d">День 0</div><div><h4>Встреча и выбор формата</h4><p>Подписываем договор с Global Plus. По A и B выставляем счёт, вы выбираете треки или артиста.</p></div></div>
+    <div class="step"><div class="d">Дни 1–7</div><div><h4>Аудит и план</h4><p>Разбираем треки и аудиторию, утверждаем план работ и график в онлайн-кабинете.</p></div></div>
+    <div class="step"><div class="d">Дни 14–21</div><div><h4>Первый пакет</h4><p>Апгрейд первого трека, 30+ вертикальных видео, Canvas, тексты и субтитры. Предложение в синхронизацию UM.</p></div></div>
+    <div class="step"><div class="d">Дни 22–90</div><div><h4>Масштабирование</h4><p>Остальные треки, съёмки и лайвы (по согласованию), еженедельные отчёты.</p></div></div>
+    <div class="step"><div class="d">День 90</div><div><h4>Итоги пилота</h4><p>Совместный разбор результатов и решение о продлении или переходе на другой формат.</p></div></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Частые вопросы</h2>
+  <details><summary>С кем заключается договор?</summary><p>С российским юрлицом Global Plus, расчёты в рублях. Unity Spirit Partners Inc. и UM Media Group участвуют как партнёры-исполнители.</p></details>
+  <details><summary>Кому принадлежат права?</summary><p>Права на фонограммы и произведения остаются у лейбла и правообладателей. Новые версии и контент оформляются в соответствии с договором.</p></details>
+  <details><summary>У нас свой продакшн. Зачем вы нам?</summary><p>Мы разгружаем вашу команду: каталог, вертикальный контент в больших объёмах и зарубежный рынок. Это та работа, на которую обычно не хватает рук.</p></details>
+  <details><summary>Почему вы не гарантируете прослушивания?</summary><p>Честно гарантировать цифры прослушиваний невозможно. Мы гарантируем объём и сроки, а зарабатываем долю от реального результата.</p></details>
+  <details><summary>Можно начать с одного трека?</summary><p>Да. Вариант A или B можно запустить на одном треке как тест, а потом расширить.</p></details>
+</div></section>
+
+<footer>
+  <p><b style="color:var(--gold2)">Global Plus × Unity Spirit Partners Inc. × UM Media Group</b></p>
+  <p style="margin-top:6px">Предложение не является публичной офертой. Окончательные условия фиксируются в договоре.</p>
+</footer>
+
+<div class="mb" id="m" onclick="if(event.target===this)closeM()">
+  <div class="mbox">
+    <h3>Выбрать формат</h3>
+    <select id="fPlan"><option>A — Фикс-Старт</option><option selected>B — Результат</option><option>C — Альянс 0 ₽</option></select>
+    <input id="fLabel" placeholder="Лейбл / компания">
+    <input id="fName" placeholder="Контактное лицо и должность">
+    <input id="fContact" placeholder="Телефон или Telegram">
+    <textarea id="fMsg" placeholder="Какие треки или артисты интересуют, комментарии"></textarea>
+    <div class="cta-row">
+      <button class="btn" onclick="closeM()">Отмена</button>
+      <button class="btn btn-gold" onclick="sendM()">📋 Скопировать заявку</button>
+    </div>
+    <p class="note" id="mNote">Заявка скопируется. Отправьте её Владимиру или продюсеру в мессенджере.</p>
+  </div>
+</div>
+
+<script>
+const f=n=>Math.round(n).toLocaleString('ru-RU')+' ₽';
+function calc(){const r=+document.getElementById('rev').value;document.getElementById('revV').textContent=f(r);
+const P={a:[450000,.05],b:[150000,.15],c:[0,.35]};
+for(const k in P){const[fee,p]=P[k];const ours=r*p;document.getElementById(k+'1').textContent=f(fee);document.getElementById(k+'2').textContent=f(ours);document.getElementById(k+'3').textContent=f(r-ours-fee);}}
+calc();
+function openM(p){if(p)document.getElementById('fPlan').value=p;document.getElementById('m').classList.add('on')}
+function closeM(){document.getElementById('m').classList.remove('on')}
+function sendM(){const g=id=>document.getElementById(id).value.trim();
+const t=`Заявка на партнёрство\nФормат: ${g('fPlan')}\nЛейбл: ${g('fLabel')}\nКонтакт: ${g('fName')} · ${g('fContact')}\nКомментарий: ${g('fMsg')}\n— из хаба Global Plus × Unity Spirit × UM Media Group`;
+const done=()=>{document.getElementById('mNote').textContent='✅ Заявка скопирована. Вставьте её в мессенджер.'};
+if(navigator.clipboard)navigator.clipboard.writeText(t).then(done).catch(()=>prompt('Скопируйте текст:',t));else prompt('Скопируйте текст:',t);}
+const links=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(scrollY>=s.offsetTop-90)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
+</script>
+</body>
+</html>
